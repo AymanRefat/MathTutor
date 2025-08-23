@@ -1,0 +1,9 @@
+{
+  "student": "Ayman Refat",
+  "knowledge": {
+    "basic algebra": false,
+    "integration": false,
+    "trigonometry": false,
+    "geometry": true
+  }
+}

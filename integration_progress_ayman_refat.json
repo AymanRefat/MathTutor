@@ -1,0 +1,25 @@
+{
+  "student": "Ayman Refat",
+  "stats": {
+    "polynomial": {
+      "asked": 1,
+      "correct": 0
+    },
+    "trigonometric": {
+      "asked": 1,
+      "correct": 0
+    },
+    "exponential": {
+      "asked": 0,
+      "correct": 0
+    },
+    "logarithmic": {
+      "asked": 0,
+      "correct": 0
+    },
+    "by_parts": {
+      "asked": 0,
+      "correct": 0
+    }
+  }
+}
